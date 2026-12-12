@@ -240,13 +240,19 @@ I have hands-on project experience deploying AWS workloads, containerizing appli
       </a><br />
       <sub><b>AWS AI Practitioner</b></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" colspan="2">
       <a href="https://www.credly.com/badges/ce2073ef-3a9e-408f-829c-5f6a109f84ad/public_url">
         <img src="https://images.credly.com/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" width="100" alt="AWS Certified CloudOps Engineer – Associate" />
       </a><br />
       <sub><b>CloudOps Engineer – Associate</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://www.credly.com/badges/1bee53b3-c699-4f4a-9592-d6aaa82d1eb7/public_url">
+        <img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="100" alt="AWS Certified Developer – Associate" />
+      </a><br />
+      <sub><b>Developer – Associate</b></sub>
     </td>
     <td align="center" colspan="2">
       <a href="https://www.credly.com/badges/c413303d-cdc3-481d-9ae6-917bb97d3d88/public_url">
@@ -265,8 +271,8 @@ I have hands-on project experience deploying AWS workloads, containerizing appli
 
 ### AWS Certifications - In Progress
 
-* **AWS Certified Developer - Associate**  — In Progress, Expected Dec 2026
-* **AWS Certified Solutions Architect - Professional**  — In Progress, Expected Feb 2027
+* **AWS Certified Solutions Architect - Professional**  — In Progress, Expected Jan 2027
+* **AWS Certified Security - Specialty** — In Progress, Expected Mar 2027
 
 
 ### Additional Training
