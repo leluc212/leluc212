@@ -60,6 +60,10 @@ Building and supporting **secure, reliable cloud-native workloads** with **AWS, 
 <table align="center">
   <tr>
     <td align="center" valign="top" width="170">
+      <img src="https://wsrv.nl/?url=images.credly.com/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png&filt=greyscale&con=-40" width="95" alt="AWS Certified Data Engineer – Associate (In Progress)" /><br/>
+      <sub><b>Data Engineer<br/>Associate</b><br/><i>Expected Jan 2027</i></sub>
+    </td>
+    <td align="center" valign="top" width="170">
       <img src="https://wsrv.nl/?url=images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png&filt=greyscale&con=-40" width="95" alt="AWS Certified Solutions Architect – Professional (In Progress)" /><br/>
       <sub><b>Solutions Architect<br/>Professional</b><br/><i>Expected Jan 2027</i></sub>
     </td>
