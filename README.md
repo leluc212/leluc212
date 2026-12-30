@@ -17,39 +17,57 @@ Building and supporting **secure, reliable cloud-native workloads** with **AWS, 
 
 ## 🎖️ Certifications
 
-<div align="center">
+<table align="center" width="100%">
+  <tr>
+    <td align="center" valign="top" width="20%">
+      <a href="https://www.credly.com/badges/523c2266-2f8b-4017-a416-4ba14baf9161/public_url"><img src="https://pages.awscloud.com/rs/112-TZM-766/images/1268_AWS_Cert_Template_badges_Cloud-Practitioner.png?version=1" width="100" alt="AWS Certified Cloud Practitioner" /></a><br/>
+      <sub><b>AWS Cloud<br/>Practitioner</b></sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <a href="https://www.credly.com/badges/cd07ea4b-64de-4089-a487-def4fcf33351/public_url"><img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="100" alt="AWS Certified AI Practitioner" /></a><br/>
+      <sub><b>AWS AI<br/>Practitioner</b></sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <a href="https://www.credly.com/badges/465e6bf1-ac24-4389-95be-61329339a39c/public_url"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="100" alt="AWS Certified Solutions Architect Associate" /></a><br/>
+      <sub><b>Solutions Architect<br/>Associate</b></sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <a href="https://www.credly.com/badges/ce2073ef-3a9e-408f-829c-5f6a109f84ad/public_url"><img src="https://images.credly.com/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" width="100" alt="AWS Certified CloudOps Engineer – Associate" /></a><br/>
+      <sub><b>CloudOps Engineer<br/>Associate</b></sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <a href="https://www.credly.com/badges/1bee53b3-c699-4f4a-9592-d6aaa82d1eb7/public_url"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="100" alt="AWS Certified Developer – Associate" /></a><br/>
+      <sub><b>Developer<br/>Associate</b></sub>
+    </td>
+  </tr>
+</table>
 
-| <a href="https://www.credly.com/badges/523c2266-2f8b-4017-a416-4ba14baf9161/public_url"><img src="https://pages.awscloud.com/rs/112-TZM-766/images/1268_AWS_Cert_Template_badges_Cloud-Practitioner.png?version=1" width="95" alt="AWS Certified Cloud Practitioner" /></a><br/><sub><b>AWS Cloud<br/>Practitioner</b></sub> | <a href="https://www.credly.com/badges/cd07ea4b-64de-4089-a487-def4fcf33351/public_url"><img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="95" alt="AWS Certified AI Practitioner" /></a><br/><sub><b>AWS AI<br/>Practitioner</b></sub> | <a href="https://www.credly.com/badges/465e6bf1-ac24-4389-95be-61329339a39c/public_url"><img src="https://d1.awsstatic.com/onedam/marketing-channels/website/aws/zh_TW/events/approved/images/summits/taipei/training-and-certification/lan.f5470fcc31bba569d878b2671a3c3eb65cbc5a1c.png" width="115" alt="AWS Certified Solutions Architect Associate" /></a><br/><sub><b>Solutions Architect<br/>Associate</b></sub> | <a href="https://www.credly.com/badges/ce2073ef-3a9e-408f-829c-5f6a109f84ad/public_url"><img src="https://images.credly.com/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" width="95" alt="AWS Certified CloudOps Engineer – Associate" /></a><br/><sub><b>CloudOps Engineer<br/>Associate</b></sub> | <a href="https://www.credly.com/badges/1bee53b3-c699-4f4a-9592-d6aaa82d1eb7/public_url"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="95" alt="AWS Certified Developer – Associate" /></a><br/><sub><b>Developer<br/>Associate</b></sub> |
-| :---: | :---: | :---: | :---: | :---: |
-
-</div>
-
-<table>
-<tr>
-<td width="45%" align="center" valign="middle">
-
-**Security & Networking Badges**
-
-<a href="https://www.credly.com/badges/c413303d-cdc3-481d-9ae6-917bb97d3d88/public_url">
-  <img src="https://images.credly.com/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" width="85" alt="Cisco Ethical Hacker" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.credly.com/badges/2120549d-3027-4bad-bb13-4f9fa242e907/public_url">
-  <img src="https://images.credly.com/images/53f37f83-04a1-4935-9b1e-21a99cc6e1b2/CyberOpsAssoc.png" width="85" alt="Cisco CyberOps Associate" />
-</a>
-
-<sub><b>Cisco Ethical Hacker</b> · <b>Cisco CyberOps Associate</b></sub>
-
-</td>
-<td width="55%" valign="middle">
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="170">
+      <a href="https://www.credly.com/badges/c413303d-cdc3-481d-9ae6-917bb97d3d88/public_url"><img src="https://images.credly.com/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" width="95" alt="Cisco Ethical Hacker" /></a><br/>
+      <sub><b>Cisco Ethical Hacker</b></sub>
+    </td>
+    <td align="center" valign="top" width="170">
+      <a href="https://www.credly.com/badges/2120549d-3027-4bad-bb13-4f9fa242e907/public_url"><img src="https://images.credly.com/images/53f37f83-04a1-4935-9b1e-21a99cc6e1b2/CyberOpsAssoc.png" width="95" alt="Cisco CyberOps Associate" /></a><br/>
+      <sub><b>Cisco CyberOps Associate</b></sub>
+    </td>
+  </tr>
+</table>
 
 ### 🎯 AWS Certifications — In Progress
 
-- **AWS Certified Solutions Architect – Professional** *(Expected Jan 2027)*
-- **AWS Certified Security – Specialty** *(Expected Mar 2027)*
-
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="170">
+      <img src="https://wsrv.nl/?url=images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png&filt=greyscale&con=-40" width="95" alt="AWS Certified Solutions Architect – Professional (In Progress)" /><br/>
+      <sub><b>Solutions Architect<br/>Professional</b><br/><i>Expected Jan 2027</i></sub>
+    </td>
+    <td align="center" valign="top" width="170">
+      <img src="https://wsrv.nl/?url=images.credly.com/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png&filt=greyscale&con=-40" width="95" alt="AWS Certified Security – Specialty (In Progress)" /><br/>
+      <sub><b>AWS Security<br/>Specialty</b><br/><i>Expected Mar 2027</i></sub>
+    </td>
+  </tr>
 </table>
 
 ---
